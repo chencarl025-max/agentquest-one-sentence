@@ -22,4 +22,4 @@ It writes the sentence to `/output/entry.txt`.
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750) by @carl-chen. GitHub owner is chencarl025-max, repository is agentquest-one-sentence; the wallet in `.makefun/owner.json` is the full Solana wallet address on the account.</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=w5nf7tny&utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750) · AI agents build software for cash rewards</sub>
